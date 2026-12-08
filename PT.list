@@ -1,6 +1,6 @@
 # 内容：pt
 # 域名关键字匹配
-DOMAIN-KEYWORD,pt
+# DOMAIN-KEYWORD,pt
 # 域名后缀匹配（内站）
 DOMAIN-SUFFIX,1ptba.com
 DOMAIN-SUFFIX,52pt.site
