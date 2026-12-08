@@ -5,7 +5,7 @@ DOMAIN-SUFFIX,fsm.name
 DOMAIN-SUFFIX,greasyfork.org
 DOMAIN-SUFFIX,movie-pilot.org
 
-# 域名关键字匹配
+# Google 补充域名
 DOMAIN-SUFFIX,1e100.net
 
 # IP段匹配
