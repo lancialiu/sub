@@ -1,23 +1,17 @@
 # 代理补充列表
 
 # 域名后缀匹配
-DOMAIN-SUFFIX,fsm.name
 DOMAIN-SUFFIX,greasyfork.org
 DOMAIN-SUFFIX,movie-pilot.org
 
 # Google 补充域名
 DOMAIN-SUFFIX,1e100.net
 
-# IP段匹配
-#IP-CIDR,142.171.133.131/32,no-resolve
-#IP-CIDR,103.115.43.2/32,no-resolve
-
-# 国外DNS
-DOMAIN-SUFFIX,1dot1dot1dot1.cloudflare-dns.com
+# 国外 DNS
+DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,dot.sb
 DOMAIN-SUFFIX,dns.umbrella.com
 DOMAIN-SUFFIX,dns.google
-DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,doh.dns.sb
 DOMAIN-SUFFIX,doh.opendns.com
 DOMAIN-SUFFIX,dns.quad9.net

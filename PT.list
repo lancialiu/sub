@@ -1,40 +1,41 @@
-# 内容：pt
-# 域名关键字匹配
-# DOMAIN-KEYWORD,pt
+# PT 站点
+
 # 域名后缀匹配（内站）
 DOMAIN-SUFFIX,1ptba.com
 DOMAIN-SUFFIX,52pt.site
 DOMAIN-SUFFIX,audiences.me
-DOMAIN-SUFFIX,audiences.info
 DOMAIN-SUFFIX,pt.btschool.club
 DOMAIN-SUFFIX,carpt.net
 DOMAIN-SUFFIX,ptchdbits.co
 DOMAIN-SUFFIX,cyanbug.net
-DOMAIN-SUFFIX,haidan.video
-DOMAIN-SUFFIX,pt.hdclone.org
+DOMAIN-SUFFIX,haidan.cc
+DOMAIN-SUFFIX,pt.hdclone.top
 DOMAIN-SUFFIX,hdfans.org
 DOMAIN-SUFFIX,hdkyl.in
+DOMAIN-SUFFIX,cf.hdkylin.com
 DOMAIN-SUFFIX,hdtime.org
 DOMAIN-SUFFIX,ourbits.club
+DOMAIN-SUFFIX,pt.ourhelp.club
 DOMAIN-SUFFIX,pttime.org
 DOMAIN-SUFFIX,pt.gtk.pw
+DOMAIN-SUFFIX,pt.gtkpw.xyz
+DOMAIN-SUFFIX,pt1.gtkpw.xyz
 DOMAIN-SUFFIX,pt.keepfrds.com
-DOMAIN-SUFFIX,ptchina.org
 DOMAIN-SUFFIX,sunnypt.top
-DOMAIN-SUFFIX,leaves.red
 DOMAIN-SUFFIX,pt.soulvoice.club
 DOMAIN-SUFFIX,pandapt.net
 DOMAIN-SUFFIX,pterclub.net
 DOMAIN-SUFFIX,qingwapt.com
-DOMAIN-SUFFIX,hddolby.com
+DOMAIN-SUFFIX,uhddolby.com
 DOMAIN-SUFFIX,hdhome.org
 DOMAIN-SUFFIX,tjupt.org
+DOMAIN-SUFFIX,tju.pt
 DOMAIN-SUFFIX,springsunday.net
 DOMAIN-SUFFIX,ubits.club
-DOMAIN-SUFFIX,hhanclub.top
+DOMAIN-SUFFIX,hhanclub.net
+DOMAIN-SUFFIX,hhan.club
 DOMAIN-SUFFIX,hdsky.me
 DOMAIN-SUFFIX,zmpt.cc
-
 
 # 域名后缀匹配（外站）
 DOMAIN-SUFFIX,fearnopeer.com
@@ -44,4 +45,5 @@ DOMAIN-SUFFIX,hd-space.org
 
 # 域名后缀匹配（9KG）
 DOMAIN-SUFFIX,happyfappy.org
+DOMAIN-SUFFIX,happyfappy.net
 DOMAIN-SUFFIX,milkie.cc
